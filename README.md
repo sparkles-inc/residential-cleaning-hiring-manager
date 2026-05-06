@@ -31,7 +31,7 @@ residential-cleaning-hiring-manager/
 
 ## Who This Is For
 
-Residential cleaning business owners who are tired of hiring on gut feel. Whether you're screening your first 10 applications or your 500th, this specialist runs the same proven process every time.
+Residential cleaning business owners who want better candidates and 90% less time spent hiring.
 
 ## What You'll Get
 
